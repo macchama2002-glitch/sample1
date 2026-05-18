@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8" />
+        <title>Blog - My Portfolio</title>
+        <meta name="description" content="技術ブログや日々の学習の記録" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link
+            rel="stylesheet"
+            href="https://unpkg.com/ress/dist/ress.min.css"
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Philosopher&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+
+    <body class="blog-page">
+        <div class="sub-cover cover-blog">
+            <header class="page-header wrapper">
+                <h1 class="align-center">
+                    <a href="index.html" class="logo-button"
+                        >
+                        <img src="images/myport_logo2.png" alt="My Portfolio">
+                        </a>
+                </h1>
+                <nav>
+                    <ul class="main-nav font-english">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="works.html">Works</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </nav>
+            </header>
+            <h2 class="page-title font-english">BLOG</h2>
+        </div>
+
+        <main class="wrapper blog-contents">
+            <article class="post">
+                <header>
+                    <h2 class="post-title">研修も残り半分を切りました</h2>
+                    <div class="post-info">
+                        <time class="post-date" datetime="2026-05-18"
+                            >2026年5月18日</time
+                        >
+                    </div>
+                </header>
+                <figure class="post-figure">
+    <figcaption class="image-caption">
+        Java100本ノックの演習画面
+    </figcaption>
+
+    <div class="post-image-scroll">
+        <img
+            class="post-thumbnail"
+            src="images/blog1.png"
+            alt="Java100本ノックの演習画面"
+        />
+    </div>
+</figure>
+               <p>
+        これまでの研修では、HTML/CSS、Java、SQLなど、Webアプリケーション開発に必要な基礎を学習しました。
+        最初はそれぞれの技術が別々のものに感じていましたが、学習を進める中で、
+        画面を作るHTML/CSS、処理を書くJava、データを扱うSQLがつながっていることを少しずつ理解できました。
+    </p>
+    
+    <h3>Javaで学んだこと</h3>
+    <p>
+        Javaでは、変数、条件分岐、繰り返し、配列、メソッドなどの基本文法を学びました。
+        また、クラス、コンストラクタ、継承、パッケージなどを通して、
+        オブジェクト指向の考え方にも触れました。
+    </p>
+    <p>
+        最初はクラスやオブジェクトの関係が分かりにくく感じましたが、
+        演習を通して「処理を部品ごとに分けて考える」という感覚が少しずつつかめてきました。
+    </p>
+    
+    <figure class="post-figure">
+    <figcaption class="image-caption">
+        SQLの演習画面
+    </figcaption>
+
+    <div class="post-image-scroll">
+        <img
+            class="post-thumbnail"
+            src="images/blog2.png"
+            alt="sqlの演習画面"
+        />
+    </div>
+    
+    <h3>SQLで学んだこと</h3>
+    <p>
+        SQLでは、データベースから必要な情報を取得するSELECT文を中心に学習しました。
+        条件を指定するWHERE句、並び替えを行うORDER BY句、集計を行う関数などを使い、
+        データを目的に合わせて扱う方法を学びました。
+    </p>
+
+    <h3>HTML/CSSで学んだこと</h3>
+    <p>
+        HTMLでは、見出しや段落、リンク、画像、表、フォームなど、
+        Webページの構造を作るための基本的なタグを学びました。
+        CSSでは、文字の大きさや色、余白、背景などを使って、
+        ページの見た目を整える方法を学びました。
+    </p>
+    <p>
+        特に難しかったのは、classやidの使い分け、画像やCSSファイルのパス指定です。
+        しかし、HTMLで構造を作り、CSSで見た目を調整するという役割の違いは理解できるようになりました。
+    </p>
+    <h3>今後の目標</h3>
+    <p>
+        今後は、HTML/CSSで作成した画面と、JavaやSQLで学んだ処理を組み合わせて、
+        実際に動くWebアプリケーションを作れるようになりたいです。
+        分からないこともまず手を動かし、調べながら理解を積み重ねていきたいです。
+    </p>
+            </article>
+
+            <aside class="sidebar">
+                <h3 class="heading-medium font-english">CATEGORY</h3>
+                <ul class="side-menu">
+    <li>
+        <a href="https://docs.oracle.com/java/" target="_blank" rel="noopener noreferrer">
+            Java
+        </a>
+    </li>
+    <li>
+        <a href="https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/index.html" target="_blank" rel="noopener noreferrer">
+            SQL
+        </a>
+    </li>
+    <li>
+        <a href="https://developer.mozilla.org/en-US/docs/Web" target="_blank" rel="noopener noreferrer">
+            HTML/CSS
+        </a>
+    </li>
+    <li>
+        <a href="https://docs.spring.io/spring-framework/reference/" target="_blank" rel="noopener noreferrer">
+            Spring
+        </a>
+    </li>
+</ul>
+            </aside>
+        </main>
+
+        <footer class="page-footer">
+            <h3 class="heading-large font-english">Contact & Info</h3>
+            <table class="info">
+                <tr>
+                    <th>Email</th>
+                    <td>dammy@gmail.com</td>
+                </tr>
+                <tr>
+                    <th>GitHub</th>
+                    <td><a href="https://github.com/macchama2002-glitch">私のgithub</a></td>
+                </tr>
+            </table>
+            <div class="copyright">
+                <small>&copy; 2026 My Portfolio</small>
+                <small class="ai-note">
+        ※本サイトで使用している一部の画像は、生成AIを活用して作成しました。
+    </small>
+            </div>
+        </footer>
+    </body>
+</html>
